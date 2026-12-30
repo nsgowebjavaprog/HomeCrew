@@ -49,22 +49,32 @@ python manage.py startapp catalog
 5. Run and check the project and apps.
 
 # ---------------------------- Step-4 ----------------------------
+### DataBase Connectivity
 
+1. python -m pip install mysqlclient
+2. update the setting.py
+3. then create same db in mysql workbench also
+4. python -m pip uninstall django
+5. pip install "Django>=6.0,<6.1"
+6. python manage.py check
+7. python manage.py makemigrations
+8. python manage.py migrate
 
+Once above cmds are working correctlly
+then see the DB and many tables are created..
+Then, move to next step.
 
-python manage.py createsuperuser
+# ---------------------------- Step-5 ----------------------------
 
+1. python manage.py createsuperuser
+2. 
 '''
-Username: nagaraj
-Email address: nagaraj@gmail.com
-Password: nagaraj 
-
+Username: n*****j
+Email address: n*****j@gmail.com
+Password: n*****j 
 '''
 
-pip install mysqlclient
-
-
-
+# ---------------------------- Step-6 ----------------------------
 
 Models.py
 
