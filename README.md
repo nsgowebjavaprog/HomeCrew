@@ -37,8 +37,7 @@ python manage.py startapp booking
 
 python manage.py startapp catalog
 
-
-
+##### update the setting.py file [add apps names]
 
 
 
