@@ -39,6 +39,12 @@ python manage.py startapp catalog
 
 ##### update the setting.py file [add apps names]
 
+# ---------------------------- Step-3 ----------------------------
+### urls, views code
+
+
+# ---------------------------- Step-4 ----------------------------
+
 
 
 python manage.py createsuperuser
